@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  >
+
+  <meta
+    name="theme-color"
+    content="#f6f7f9"
+  >
+
+  <meta
+    name="apple-mobile-web-app-capable"
+    content="yes"
+  >
+
+  <meta
+    name="apple-mobile-web-app-status-bar-style"
+    content="default"
+  >
+
+  <meta
+    name="apple-mobile-web-app-title"
+    content="Gabon French"
+  >
+
+  <title>Gabon Mission French</title>
+
+  <link
+    rel="manifest"
+    href="manifest.json"
+  >
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+</head>
+
+
+<body>
+
+
+<div id="app">
+
+
+  <!-- 상단 -->
+
+  <header class="top-header">
+
+    <div>
+
+      <p class="eyebrow">
+        GABON MISSION
+      </p>
+
+      <h1>
+        French
+      </h1>
+
+    </div>
+
+
+    <div class="header-actions">
+
+      <span
+        id="networkStatus"
+        class="network-status"
+      >
+        ●
+      </span>
+
+
+      <button
+        id="favoriteHeaderButton"
+        class="icon-button"
+      >
+        ★
+      </button>
+
+    </div>
+
+  </header>
+
+
+
+  <main>
+
+
+    <!-- =====================
+         홈
+    ====================== -->
+
+    <section
+      id="homeView"
+      class="view active"
+    >
+
+
+      <div class="mission-card">
+
+        <span class="mission-label">
+          LIBREVILLE 2026
+        </span>
+
+
+        <h2>
+          Convention Internationale
+        </h2>
+
+
+        <p>
+          21–23 août 2026
+        </p>
+
+
+        <p>
+          Palais des Sports de Libreville
+        </p>
+
+
+        <strong>
+          Entrée gratuite
+        </strong>
+
+      </div>
+
+
+
+      <!-- 빠른 전도 -->
+
+      <button
+        id="quickEvangelismButton"
+        class="quick-start-button"
+      >
+
+        <span class="quick-start-icon">
+          ⚡
+        </span>
+
+
+        <span>
+
+          <strong>
+            빠른 전도 시작
+          </strong>
+
+          <small>
+            현장에서 순서대로 보여주기
+          </small>
+
+        </span>
+
+
+        <span class="quick-start-arrow">
+          →
+        </span>
+
+      </button>
+
+
+
+      <div class="section-header">
+
+        <h2>
+          바로 사용하기
+        </h2>
+
+      </div>
+
+
+
+      <div class="quick-grid">
+
+
+        <button
+          class="quick-card"
+          data-category="evangelism"
+        >
+
+          <span class="quick-icon">
+            🚶
+          </span>
+
+          <strong>
+            노방전도
+          </strong>
+
+          <small>
+            실제 대화 표현
+          </small>
+
+        </button>
+
+
+
+        <button
+          class="quick-card"
+          data-category="convention"
+        >
+
+          <span class="quick-icon">
+            📖
+          </span>
+
+          <strong>
+            컨벤션 초청
+          </strong>
+
+          <small>
+            날짜 · 장소 · 시간
+          </small>
+
+        </button>
+
+
+
+        <button
+          class="quick-card"
+          data-category="help"
+        >
+
+          <span class="quick-icon">
+            🆘
+          </span>
+
+          <strong>
+            대화 막혔을 때
+          </strong>
+
+          <small>
+            천천히 · 다시 말하기
+          </small>
+
+        </button>
+
+
+
+        <button
+          class="quick-card"
+          data-category="visit"
+        >
+
+          <span class="quick-icon">
+            🏠
+          </span>
+
+          <strong>
+            가정심방
+          </strong>
+
+          <small>
+            실제 생활 대화
+          </small>
+
+        </button>
+
+
+      </div>
+
+
+
+      <!-- 포스터 -->
+
+      <button
+        id="posterButton"
+        class="poster-preview-button"
+      >
+
+        <div>
+
+          <span class="poster-small-label">
+            CONVENTION
+          </span>
+
+          <strong>
+            컨벤션 포스터 보기
+          </strong>
+
+          <small>
+            상대방에게 바로 보여주기
+          </small>
+
+        </div>
+
+        <span>
+          🖼️
+        </span>
+
+      </button>
+
+
+
+      <div class="section-header">
+
+        <h2>
+          자주 쓰는 표현
+        </h2>
+
+      </div>
+
+
+      <div id="homePhraseList">
+      </div>
+
+
+    </section>
+
+
+
+    <!-- =====================
+         카테고리
+    ====================== -->
+
+    <section
+      id="phraseView"
+      class="view"
+    >
+
+
+      <div class="view-title-row">
+
+
+        <button
+          id="backButton"
+          class="back-button"
+        >
+          ←
+        </button>
+
+
+        <div>
+
+          <p
+            id="phraseCategoryLabel"
+            class="eyebrow"
+          >
+            CATEGORY
+          </p>
+
+          <h2
+            id="phraseCategoryTitle"
+          >
+            회화
+          </h2>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="search-box">
+
+        <span>
+          🔎
+        </span>
+
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="한국어 또는 프랑스어 검색"
+          autocomplete="off"
+        >
+
+      </div>
+
+
+      <div
+        id="phraseList"
+        class="phrase-list"
+      >
+      </div>
+
+
+    </section>
+
+
+
+    <!-- =====================
+         즐겨찾기
+    ====================== -->
+
+    <section
+      id="favoritesView"
+      class="view"
+    >
+
+
+      <div class="view-title-row">
+
+        <button
+          id="favoriteBackButton"
+          class="back-button"
+        >
+          ←
+        </button>
+
+
+        <div>
+
+          <p class="eyebrow">
+            SAVED
+          </p>
+
+          <h2>
+            즐겨찾기
+          </h2>
+
+        </div>
+
+      </div>
+
+
+      <div
+        id="favoritesList"
+        class="phrase-list"
+      >
+      </div>
+
+
+    </section>
+
+
+
+    <!-- =====================
+         빠른 전도
+    ====================== -->
+
+    <section
+      id="quickView"
+      class="view"
+    >
+
+
+      <div class="quick-top-row">
+
+
+        <button
+          id="quickCloseButton"
+          class="back-button"
+        >
+          ×
+        </button>
+
+
+        <span
+          id="quickCounter"
+          class="quick-counter"
+        >
+          1 / 10
+        </span>
+
+
+        <button
+          id="quickPosterButton"
+          class="small-poster-button"
+        >
+          포스터
+        </button>
+
+
+      </div>
+
+
+
+      <div class="quick-conversation-card">
+
+
+        <p
+          id="quickFrench"
+          class="quick-french"
+        >
+        </p>
+
+
+        <p
+          id="quickKorean"
+          class="quick-korean"
+        >
+        </p>
+
+
+        <div class="quick-speech-buttons">
+
+
+          <button
+            id="quickSpeakButton"
+            class="primary-action"
+          >
+            🔊 듣기
+          </button>
+
+
+          <button
+            id="quickSlowButton"
+            class="secondary-action"
+          >
+            🐢 천천히
+          </button>
+
+
+        </div>
+
+
+      </div>
+
+
+
+      <div class="quick-navigation">
+
+
+        <button
+          id="quickPreviousButton"
+        >
+          ← 이전
+        </button>
+
+
+        <button
+          id="quickNextButton"
+          class="quick-next"
+        >
+          다음 →
+        </button>
+
+
+      </div>
+
+
+    </section>
+
+
+  </main>
+
+
+</div>
+
+
+
+<!-- =========================
+     문장 크게 보기
+========================== -->
+
+<div
+  id="phraseModal"
+  class="modal"
+>
+
+
+  <div class="modal-content">
+
+
+    <button
+      id="closeModalButton"
+      class="modal-close"
+    >
+      ×
+    </button>
+
+
+    <p
+      id="modalFrench"
+      class="modal-french"
+    >
+    </p>
+
+
+    <p
+      id="modalKorean"
+      class="modal-korean"
+    >
+    </p>
+
+
+    <div class="modal-actions">
+
+
+      <button
+        id="modalSpeakButton"
+        class="primary-action"
+      >
+        🔊 듣기
+      </button>
+
+
+      <button
+        id="modalSlowButton"
+        class="secondary-action"
+      >
+        🐢 천천히
+      </button>
+
+
+    </div>
+
+
+  </div>
+
+</div>
+
+
+
+<!-- =========================
+     포스터 전체화면
+========================== -->
+
+<div
+  id="posterModal"
+  class="poster-modal"
+>
+
+
+  <button
+    id="closePosterButton"
+    class="poster-close"
+  >
+    ×
+  </button>
+
+
+  <img
+    src="images/convention-poster.jpg"
+    alt="Libreville 2026 Convention Poster"
+  >
+
+
+</div>
+
+
+
+<script src="phrases.js"></script>
+
+<script src="app.js"></script>
+
+
+</body>
+
+</html>
